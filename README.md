@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Lakshay 👋
 
-<!--
-**lakshay-parcha-69/lakshay-parcha-69** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack & WordPress Plugin Developer from Delhi, India.
+Working remotely with a Canada-based client on WooCommerce and custom plugins.
 
-Here are some ideas to get you started:
+## What I work with
+- PHP, WordPress, WooCommerce, MySQL
+- JavaScript (React, in progress)
+- TypeScript and Node.js (learning via Full Stack Open)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+- Working through Full Stack Open
+- Building personal projects in public
+- Looking for remote Full Stack / WordPress roles
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/lakshay-parcha
